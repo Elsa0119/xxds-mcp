@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.Horace-Maxwell/horosa-skill -->
 
-> **xxds-mcp** — 基于开源项目 horosa-skill（AGPL-3.0，作者 Horace Maxwell，https://github.com/Horace-Maxwell/horosa-skill）的改名副本：把显示文字中的「星阙」替换为「星星大师」，其余算法与代码未改。原许可证见 [LICENSE](LICENSE)。
+> 感恩荀爽团队各位老师的付出，**xxds-mcp** — 基于开源项目 horosa-skill（AGPL-3.0，作者 Horace Maxwell，https://github.com/Horace-Maxwell/horosa-skill），原许可证见 [LICENSE](LICENSE)。
 
 `horosa-skill` 是这个仓库真正可运行的核心子项目。它把星星大师 / Horosa 的本地算法、AI 导出协议、离线 runtime、MCP 暴露层和本地数据管理统一进一个 Python 包里。
 
